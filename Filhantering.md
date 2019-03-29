@@ -16,4 +16,4 @@ Kill= Kommandon Avslutar processer.
 
 Ifconfig= Den visar nätverksinställningar. Den har samma funktion som Ipconfig i Windows.
 
-Sudo apt= med hjälp av denna kommandon kan man inställera ett program.
+Adduser = Med hjälp av denna kommandn man kan skapa användare och man måste vara root för att kunna skapa.
