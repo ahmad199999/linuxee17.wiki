@@ -16,4 +16,6 @@ Kill= Kommandon Avslutar processer.
 
 Ifconfig= Den visar nätverksinställningar. Den har samma funktion som Ipconfig i Windows.
 
+Sudo su = Med hjälp av detta kan man gå i root mode.
+
 Adduser = Med hjälp av denna kommandn man kan skapa användare och man måste vara root för att kunna skapa.
