@@ -1,5 +1,6 @@
 Sudo apt-get upgrade= Kommandon uppgradera systemet.  
-History= Kommandon visar upp alla kommandon som du skrivit när du startade Terminal.
+
+History= Kommandon visar upp alla kommandon som man skrivit när man startade Terminal.
 PWD= Den här kommandon visar i vilken direktory man är.
 Sudo poweroff= Den stänger ner datorn. 
 Mkdir= skapar ett nytt direktory.
