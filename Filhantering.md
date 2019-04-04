@@ -16,5 +16,5 @@
 16 RM = Den tar bort katalag eller textfil.
 17 Mv = Den flytter på filer eller katalog.
 18 Usermod = Med den kan man låsa ett konto eller låsa upp ett konto och osv...
-19 Su = Ta oss till root mode.
+19 Su = Tar oss till root mode.
 20 
